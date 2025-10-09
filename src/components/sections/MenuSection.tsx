@@ -54,17 +54,17 @@ export default function MenuSection() {
           {/* Drinks Column */}
           <div className="space-y-8">
             {drinks.map((category, index) => (
-              <Card key={index} className="bg-card border-primary/20 hover:border-accent transition-all duration-300 transform hover:scale-[1.02] group">
+              <Card key={index} className="bg-card border-primary/20 hover:border-accent transition-all duration-300 transform hover:scale-105 group">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-3 text-3xl font-headline text-accent">
-                    <category.icon className="h-7 w-7 group-hover:animate-pulse" />
+                    <category.icon className="h-7 w-7 group-hover:animate-spin" />
                     {category.category}
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-3">
                     {category.items.map((item, itemIndex) => (
-                      <li key={itemIndex} className="flex justify-between text-primary-foreground text-lg">
+                      <li key={itemIndex} className="flex justify-between text-primary-foreground text-lg hover:text-accent transition-colors duration-200">
                         <span>{item.name}</span>
                         <span className="font-bold text-primary">{item.price}</span>
                       </li>
@@ -77,16 +77,16 @@ export default function MenuSection() {
 
           {/* Combos Column */}
           <div className="space-y-8">
-             <Card className="bg-card border-primary/20 hover:border-accent transition-all duration-300 h-full transform hover:scale-[1.02] group">
+             <Card className="bg-card border-primary/20 hover:border-accent transition-all duration-300 h-full transform hover:scale-105 group">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-3 text-3xl font-headline text-accent">
-                    <Sparkles className="h-7 w-7 group-hover:animate-pulse" />
+                    <Sparkles className="h-7 w-7 group-hover:animate-ping" />
                     Combos Especiales
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   {combos.map((combo, index) => (
-                    <div key={index} className="p-4 rounded-lg bg-black/30 border border-primary/10 hover:bg-primary/10 transition-colors">
+                    <div key={index} className="p-4 rounded-lg bg-black/30 border border-primary/10 hover:bg-primary/10 transition-all duration-300 transform hover:scale-105">
                       <div className="flex justify-between items-baseline">
                         <h4 className="font-bold text-xl text-primary-foreground">{combo.name}</h4>
                         <p className="font-bold text-2xl text-accent">{combo.price}</p>
