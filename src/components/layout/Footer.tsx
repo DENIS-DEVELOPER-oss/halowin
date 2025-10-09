@@ -1,16 +1,15 @@
-import { Ghost, Skull } from 'lucide-react';
-import { SpiderIcon } from '@/components/icons/SpiderIcon';
-import { BatIcon } from '../icons/BatIcon';
+import { Ghost, Skull, Dna } from 'lucide-react';
+import { CoffinIcon } from '@/components/icons/CoffinIcon';
 
 export default function Footer() {
   return (
     <footer className="bg-black border-t border-primary/20 py-12">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-muted-foreground">
         <div className="flex justify-center gap-8 mb-6">
-          <Skull className="h-8 w-8 text-primary/50" />
-          <BatIcon className="h-8 w-8 text-primary/50" />
-          <Ghost className="h-8 w-8 text-primary/50" />
-          <SpiderIcon className="h-8 w-8 text-primary/50" />
+          <Skull className="h-8 w-8 text-primary/50 hover:text-accent hover:scale-125 transition-all" />
+          <CoffinIcon className="h-8 w-8 text-primary/50 hover:text-accent hover:scale-125 transition-all" />
+          <Ghost className="h-8 w-8 text-primary/50 hover:text-accent hover:scale-125 transition-all" />
+          <Dna className="h-8 w-8 text-primary/50 hover:text-accent hover:scale-125 transition-all" />
         </div>
         <p className="text-sm">
           &copy; {new Date().getFullYear()} Crypt Party. Todos los derechos reservados.

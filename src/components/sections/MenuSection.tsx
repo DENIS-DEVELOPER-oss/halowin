@@ -1,24 +1,24 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { GlassWater, Beer, Sparkles } from "lucide-react";
+import { GlassWater, Beer, Sparkles, TestTube2 } from "lucide-react";
 
 const drinks = [
+  {
+    category: "Pócimas",
+    icon: TestTube2,
+    items: [
+      { name: "Pisco Sour Infernal", price: "S/ 15" },
+      { name: "Chilcano de Ultratumba", price: "S/ 12" },
+      { name: "Elixir de Vampiro", price: "S/ 18" },
+      { name: "Veneno de Bruja", price: "S/ 15" },
+    ],
+  },
   {
     category: "Cervezas",
     icon: Beer,
     items: [
-      { name: "Pilsen", price: "S/ 10" },
-      { name: "Cusqueña", price: "S/ 12" },
-      { name: "Heineken", price: "S/ 14" },
-    ],
-  },
-  {
-    category: "Tragos Cortos",
-    icon: GlassWater,
-    items: [
-      { name: "Pisco Sour", price: "S/ 15" },
-      { name: "Chilcano", price: "S/ 12" },
-      { name: "Cuba Libre", price: "S/ 18" },
-      { name: "Vodka con Naranja", price: "S/ 15" },
+      { name: "Pilsen (Sangre de Humano)", price: "S/ 10" },
+      { name: "Cusqueña (Lágrimas de Demonio)", price: "S/ 12" },
+      { name: "Heineken (Agua del Inframundo)", price: "S/ 14" },
     ],
   },
 ];
@@ -46,7 +46,7 @@ export default function MenuSection() {
     <section id="menu" className="py-20 sm:py-32 bg-background border-y-2 border-primary/30">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="font-headline text-5xl md:text-6xl text-primary-foreground">Menú y Combos</h2>
+          <h2 className="font-headline text-5xl md:text-7xl text-primary-foreground drop-shadow-[0_2px_8px_hsl(var(--foreground)/0.3)]">Menú y Combos</h2>
           <p className="mt-4 text-lg text-muted-foreground">Elixir para las almas oscuras.</p>
         </div>
 
@@ -54,19 +54,19 @@ export default function MenuSection() {
           {/* Drinks Column */}
           <div className="space-y-8">
             {drinks.map((category, index) => (
-              <Card key={index} className="bg-card border-primary/20 hover:border-primary transition-all duration-300">
+              <Card key={index} className="bg-card border-primary/20 hover:border-accent transition-all duration-300 transform hover:scale-[1.02]">
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-3 text-2xl font-headline text-primary">
-                    <category.icon className="h-6 w-6" />
+                  <CardTitle className="flex items-center gap-3 text-3xl font-headline text-accent">
+                    <category.icon className="h-7 w-7" />
                     {category.category}
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <ul className="space-y-2">
+                  <ul className="space-y-3">
                     {category.items.map((item, itemIndex) => (
-                      <li key={itemIndex} className="flex justify-between text-primary-foreground">
+                      <li key={itemIndex} className="flex justify-between text-primary-foreground text-lg">
                         <span>{item.name}</span>
-                        <span className="font-bold">{item.price}</span>
+                        <span className="font-bold text-primary">{item.price}</span>
                       </li>
                     ))}
                   </ul>
@@ -77,10 +77,10 @@ export default function MenuSection() {
 
           {/* Combos Column */}
           <div className="space-y-8">
-             <Card className="bg-card border-primary/20 hover:border-primary transition-all duration-300 h-full">
+             <Card className="bg-card border-primary/20 hover:border-accent transition-all duration-300 h-full transform hover:scale-[1.02]">
                 <CardHeader>
-                  <CardTitle className="flex items-center gap-3 text-2xl font-headline text-primary">
-                    <Sparkles className="h-6 w-6" />
+                  <CardTitle className="flex items-center gap-3 text-3xl font-headline text-accent">
+                    <Sparkles className="h-7 w-7" />
                     Combos Especiales
                   </CardTitle>
                 </CardHeader>
@@ -88,8 +88,8 @@ export default function MenuSection() {
                   {combos.map((combo, index) => (
                     <div key={index} className="p-4 rounded-lg bg-black/30 border border-primary/10">
                       <div className="flex justify-between items-baseline">
-                        <h4 className="font-bold text-lg text-primary-foreground">{combo.name}</h4>
-                        <p className="font-bold text-xl text-accent">{combo.price}</p>
+                        <h4 className="font-bold text-xl text-primary-foreground">{combo.name}</h4>
+                        <p className="font-bold text-2xl text-accent">{combo.price}</p>
                       </div>
                       <CardDescription className="text-muted-foreground mt-1">{combo.description}</CardDescription>
                     </div>
