@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "A spooky forest at night with fog.",
+      "imageUrl": "https://picsum.photos/seed/101/1920/1080",
+      "imageHint": "spooky forest"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A haunted house on a hill under a full moon.",
+      "imageUrl": "https://picsum.photos/seed/102/800/600",
+      "imageHint": "haunted house"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A ghostly figure appearing in a dark hallway.",
+      "imageUrl": "https://picsum.photos/seed/103/800/600",
+      "imageHint": "ghostly figure"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A close-up of a carved jack-o'-lantern with a menacing grin.",
+      "imageUrl": "https://picsum.photos/seed/104/800/600",
+      "imageHint": "jack o lantern"
+    },
+    {
+      "id": "gallery-4",
+      "description": "An old, creepy doll with cracked porcelain skin sitting on a chair.",
+      "imageUrl": "https://picsum.photos/seed/105/800/600",
+      "imageHint": "creepy doll"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A large spider web covered in morning dew.",
+      "imageUrl": "https://picsum.photos/seed/106/800/600",
+      "imageHint": "spider web"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A zombie hand reaching up from a grave.",
+      "imageUrl": "https://picsum.photos/seed/107/800/600",
+      "imageHint": "zombie hand"
+    }
+  ]
 }
