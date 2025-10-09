@@ -1,10 +1,9 @@
 'use client';
 
-import { useFormState } from 'react-dom';
+import { useActionState, useEffect } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { useEffect } from 'react';
 import { useToast } from "@/hooks/use-toast";
 import { submitRsvp } from '@/app/actions';
 import { Button } from "@/components/ui/button";
@@ -23,7 +22,7 @@ type RsvpFormValues = z.infer<typeof RsvpSchema>;
 
 export default function RsvpSection() {
   const { toast } = useToast();
-  const [state, formAction] = useFormState(submitRsvp, { message: null, errors: {} });
+  const [state, formAction] = useActionState(submitRsvp, { message: null, errors: {} });
 
   const form = useForm<RsvpFormValues>({
     resolver: zodResolver(RsvpSchema),
