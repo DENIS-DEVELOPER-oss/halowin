@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Noche tenebrosa con murciélagos sobre un castillo embrujado.",
-      "imageUrl": "https://picsum.photos/seed/bats/1920/1080",
-      "imageHint": "haunted castle"
+      "description": "Un bosque oscuro y neblinoso en la noche.",
+      "imageUrl": "https://picsum.photos/seed/darkforest/1920/1080",
+      "imageHint": "dark forest"
     },
     {
       "id": "gallery-1",
