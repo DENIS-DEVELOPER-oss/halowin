@@ -29,9 +29,10 @@ export default function Header() {
           </Link>
           <nav className="hidden md:flex items-center gap-4">
             <Link href="#detalles" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Detalles</Link>
+            <Link href="#menu" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Menú</Link>
             <Link href="#galeria" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Galería</Link>
             <Link href="#ubicacion" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Ubicación</Link>
-            <Link href="#rsvp" className="text-sm font-medium bg-primary text-primary-foreground hover:bg-accent px-4 py-2 rounded-md transition-colors">ENTRADAS</Link>
+            <Link href="#entradas" className="text-sm font-medium bg-primary text-primary-foreground hover:bg-accent px-4 py-2 rounded-md transition-colors">ENTRADAS</Link>
           </nav>
         </div>
       </div>

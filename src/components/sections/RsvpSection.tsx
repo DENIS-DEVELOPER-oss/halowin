@@ -51,11 +51,11 @@ export default function RsvpSection() {
   }, [state, toast, form]);
 
   return (
-    <section id="rsvp" className="py-20 sm:py-32 bg-black">
+    <section id="entradas" className="py-20 sm:py-32 bg-black">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-2xl">
         <Card className="border-primary/50 shadow-lg shadow-primary/20">
           <CardHeader className="text-center">
-            <CardTitle className="font-headline text-5xl text-primary">Pide tu Entrada</CardTitle>
+            <CardTitle className="font-headline text-5xl text-primary">Compra tu Entrada</CardTitle>
             <CardDescription className="text-lg pt-2 text-muted-foreground">Preventa: S/ 15.00 | En puerta: S/ 20.00</CardDescription>
           </CardHeader>
           <CardContent>
@@ -101,14 +101,14 @@ export default function RsvpSection() {
                   )}
                 />
                 <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-accent text-lg py-6" disabled={form.formState.isSubmitting}>
-                  Comprar Entradas
+                  Reservar Entradas
                 </Button>
               </form>
             </Form>
           </CardContent>
           <CardFooter className='flex-col gap-2 text-center text-sm text-muted-foreground'>
-             <p>Para comprar, contáctanos:</p>
-             <p className='font-bold text-lg text-primary-foreground'>+930 789 609</p>
+             <p>Completa el pago contactándonos por WhatsApp o Yape:</p>
+             <p className='font-bold text-lg text-primary-foreground'>+51 930 789 609</p>
           </CardFooter>
         </Card>
       </div>

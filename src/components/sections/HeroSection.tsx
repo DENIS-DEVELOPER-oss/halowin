@@ -30,7 +30,7 @@ export default function HeroSection({ image }: HeroSectionProps) {
           ¡Ven con tu mejor traje y gana premios!
         </p>
         <Button asChild size="lg" className="mt-8 bg-primary hover:bg-accent transition-all duration-300 transform hover:scale-105 shadow-lg shadow-primary/30">
-          <Link href="#rsvp">
+          <Link href="#entradas">
             Pide tu Entrada
             <Ticket className="ml-2 h-5 w-5" />
           </Link>

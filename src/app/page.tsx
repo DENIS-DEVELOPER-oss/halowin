@@ -3,6 +3,7 @@ import DetailsSection from '@/components/sections/DetailsSection';
 import GallerySection from '@/components/sections/GallerySection';
 import MapSection from '@/components/sections/MapSection';
 import RsvpSection from '@/components/sections/RsvpSection';
+import MenuSection from '@/components/sections/MenuSection';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
     <main>
       <HeroSection image={heroImage} />
       <DetailsSection />
+      <MenuSection />
       <GallerySection images={galleryImages} />
       <MapSection />
       <RsvpSection />
