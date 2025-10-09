@@ -42,7 +42,7 @@ export default function DetailsSection() {
     <section id="detalles" className="py-20 sm:py-32 bg-black">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-            <h2 className="font-headline text-5xl md:text-7xl text-primary drop-shadow-[0_2px_8px_hsl(var(--primary)/0.5)]">Detalles del Evento</h2>
+            <h2 className="font-headline text-5xl md:text-7xl text-primary drop-shadow-[0_2px_10px_hsl(var(--primary)/0.6)]">Detalles del Evento</h2>
             <p className="mt-4 text-lg text-muted-foreground">Diversión garantizada en la noche más oscura.</p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

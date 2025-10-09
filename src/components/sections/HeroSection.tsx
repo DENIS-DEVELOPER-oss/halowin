@@ -23,7 +23,7 @@ export default function HeroSection({ image }: HeroSectionProps) {
       )}
       <div className="absolute inset-0 bg-black/80" />
       <div className="relative z-10 flex flex-col items-center p-4">
-        <h1 className="font-headline text-8xl md:text-9xl lg:text-[12rem] font-black text-primary drop-shadow-[0_5px_15px_hsl(var(--primary)/0.6)]">
+        <h1 className="font-headline text-8xl md:text-9xl lg:text-[12rem] font-black text-primary drop-shadow-[0_5px_20px_hsl(var(--primary)/0.8)]">
           Crypt Party
         </h1>
         <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/90 font-body drop-shadow-[0_2px_2px_rgba(0,0,0,0.9)]">
