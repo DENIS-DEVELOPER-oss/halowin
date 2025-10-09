@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['PT Sans', 'sans-serif'],
-        headline: ['Metal Mania', 'serif'],
+        body: ['Metal Mania', 'cursive'],
+        headline: ['Metal Mania', 'cursive'],
         code: ['monospace'],
       },
       colors: {
