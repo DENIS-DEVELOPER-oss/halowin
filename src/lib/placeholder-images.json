@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Un camino oscuro y misterioso en un bosque de noche.",
-      "imageUrl": "https://picsum.photos/seed/eeriepath/1920/1080",
-      "imageHint": "dark path"
+      "description": "Un cementerio de noche con manos saliendo de la tierra.",
+      "imageUrl": "https://picsum.photos/seed/graveyardhands/1920/1080",
+      "imageHint": "graveyard hands"
     },
     {
       "id": "gallery-1",
