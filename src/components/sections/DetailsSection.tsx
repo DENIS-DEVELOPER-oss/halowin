@@ -47,10 +47,10 @@ export default function DetailsSection() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {details.map((detail, index) => (
-            <Card key={index} className="bg-card border-primary/20 hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all duration-300 transform hover:-translate-y-2">
+            <Card key={index} className="bg-card border-primary/20 hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all duration-300 transform hover:-translate-y-2 group">
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                 <CardTitle className="text-sm font-medium text-muted-foreground">{detail.title}</CardTitle>
-                <detail.icon className="h-6 w-6 text-accent" />
+                <detail.icon className="h-6 w-6 text-accent group-hover:animate-pulse" />
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold text-primary-foreground">{detail.value}</div>
@@ -60,10 +60,10 @@ export default function DetailsSection() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 mt-8 max-w-4xl mx-auto">
           {otherDetails.map((detail, index) => (
-             <Card key={index} className="bg-card border-primary/20 hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all duration-300 transform hover:-translate-y-2">
+             <Card key={index} className="bg-card border-primary/20 hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all duration-300 transform hover:-translate-y-2 group">
               <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                 <CardTitle className="text-sm font-medium text-muted-foreground">{detail.title}</CardTitle>
-                <detail.icon className="h-6 w-6 text-accent" />
+                <detail.icon className="h-6 w-6 text-accent group-hover:animate-pulse" />
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold text-primary-foreground">{detail.value}</div>
