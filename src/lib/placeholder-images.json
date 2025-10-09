@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Un bosque oscuro y neblinoso en la noche.",
-      "imageUrl": "https://picsum.photos/seed/darkforest/1920/1080",
-      "imageHint": "dark forest"
+      "description": "Un camino oscuro y misterioso en un bosque de noche.",
+      "imageUrl": "https://picsum.photos/seed/eeriepath/1920/1080",
+      "imageHint": "dark path"
     },
     {
       "id": "gallery-1",
