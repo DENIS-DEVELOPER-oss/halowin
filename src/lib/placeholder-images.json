@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "A gothic woman in red holding a skull in a spooky setting.",
-      "imageUrl": "https://picsum.photos/seed/201/1920/1080",
-      "imageHint": "gothic woman"
+      "description": "Un bosque encantado y oscuro con niebla.",
+      "imageUrl": "https://picsum.photos/seed/creepyforest/1920/1080",
+      "imageHint": "enchanted forest"
     },
     {
       "id": "gallery-1",
