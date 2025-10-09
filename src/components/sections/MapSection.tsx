@@ -3,7 +3,7 @@
 import { APIProvider, Map, Marker } from '@vis.gl/react-google-maps';
 import { Skull } from 'lucide-react';
 
-const position = { lat: 34.0522, lng: -118.2437 }; // Example: Los Angeles
+const position = { lat: -15.8402, lng: -70.0219 }; // Puno, Peru
 const API_KEY = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || '';
 
 export default function MapSection() {
@@ -12,14 +12,14 @@ export default function MapSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
             <h2 className="font-headline text-5xl md:text-6xl text-primary">Encuentra tu Destino</h2>
-            <p className="mt-4 text-lg text-muted-foreground">El mal te espera en Calle Falsa 123.</p>
+            <p className="mt-4 text-lg text-muted-foreground">El mal te espera en Local de Eventos Pipo - Titikaka 175, Puno.</p>
         </div>
         <div className="aspect-video w-full rounded-lg overflow-hidden border-4 border-primary/50 shadow-lg shadow-primary/20">
           {API_KEY ? (
             <APIProvider apiKey={API_KEY}>
               <Map
                 center={position}
-                zoom={14}
+                zoom={15}
                 mapId="halloween_map"
                 disableDefaultUI={true}
                 gestureHandling={'greedy'}

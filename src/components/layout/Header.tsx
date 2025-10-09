@@ -23,15 +23,15 @@ export default function Header() {
     )}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          <Link href="/" className="flex items-center gap-2 text-xl font-bold font-headline text-primary-foreground hover:text-accent transition-colors">
+          <Link href="/" className="flex items-center gap-2 text-2xl font-bold font-headline text-primary-foreground hover:text-accent transition-colors">
             <Skull className="h-6 w-6 text-primary" />
-            Jalowin
+            Crypt Party
           </Link>
           <nav className="hidden md:flex items-center gap-4">
             <Link href="#detalles" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Detalles</Link>
             <Link href="#galeria" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Galería</Link>
             <Link href="#ubicacion" className="text-sm font-medium text-primary-foreground hover:text-accent transition-colors">Ubicación</Link>
-            <Link href="#rsvp" className="text-sm font-medium bg-primary text-primary-foreground hover:bg-accent px-4 py-2 rounded-md transition-colors">RSVP</Link>
+            <Link href="#rsvp" className="text-sm font-medium bg-primary text-primary-foreground hover:bg-accent px-4 py-2 rounded-md transition-colors">ENTRADAS</Link>
           </nav>
         </div>
       </div>

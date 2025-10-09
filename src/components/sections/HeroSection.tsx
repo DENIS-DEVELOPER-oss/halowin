@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { ImagePlaceholder } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
-import { ArrowDown } from 'lucide-react';
+import { Ticket } from 'lucide-react';
 
 interface HeroSectionProps {
   image?: ImagePlaceholder;
@@ -21,18 +21,18 @@ export default function HeroSection({ image }: HeroSectionProps) {
           data-ai-hint={image.imageHint}
         />
       )}
-      <div className="absolute inset-0 bg-black/60" />
+      <div className="absolute inset-0 bg-black/70" />
       <div className="relative z-10 flex flex-col items-center p-4">
-        <h1 className="font-headline text-6xl md:text-8xl lg:text-9xl font-black text-primary-foreground drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)]">
-          Fiesta de Jalowin
+        <h1 className="font-headline text-7xl md:text-9xl lg:text-[10rem] font-black text-primary-foreground drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)]">
+          Crypt Party
         </h1>
         <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/90 font-body drop-shadow-[0_2px_2px_rgba(0,0,0,0.7)]">
-          Una Noche de Terror Inolvidable
+          ¡Ven con tu mejor traje y gana premios!
         </p>
         <Button asChild size="lg" className="mt-8 bg-primary hover:bg-accent transition-all duration-300 transform hover:scale-105 shadow-lg shadow-primary/30">
           <Link href="#rsvp">
-            Confirma tu Asistencia
-            <ArrowDown className="ml-2 h-5 w-5 animate-bounce" />
+            Pide tu Entrada
+            <Ticket className="ml-2 h-5 w-5" />
           </Link>
         </Button>
       </div>

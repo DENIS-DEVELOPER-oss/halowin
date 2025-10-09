@@ -13,10 +13,10 @@ export default function Footer() {
           <SpiderIcon className="h-8 w-8 text-primary/50" />
         </div>
         <p className="text-sm">
-          &copy; {new Date().getFullYear()} Fiesta de Jalowin. Todos los derechos reservados.
+          &copy; {new Date().getFullYear()} Crypt Party. Todos los derechos reservados.
         </p>
         <p className="text-xs mt-2">
-          Prepárate para gritar.
+          www.cryptpartyfest.com
         </p>
       </div>
     </footer>

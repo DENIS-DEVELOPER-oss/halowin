@@ -8,7 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import { submitRsvp } from '@/app/actions';
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { PartyPopper } from 'lucide-react';
 
@@ -55,8 +55,8 @@ export default function RsvpSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-2xl">
         <Card className="border-primary/50 shadow-lg shadow-primary/20">
           <CardHeader className="text-center">
-            <CardTitle className="font-headline text-5xl text-primary">Confirma tu Asistencia</CardTitle>
-            <CardDescription className="text-lg pt-2 text-muted-foreground">No te quedes fuera de la noche más terrorífica del año.</CardDescription>
+            <CardTitle className="font-headline text-5xl text-primary">Pide tu Entrada</CardTitle>
+            <CardDescription className="text-lg pt-2 text-muted-foreground">Preventa: S/ 15.00 | En puerta: S/ 20.00</CardDescription>
           </CardHeader>
           <CardContent>
             <Form {...form}>
@@ -92,7 +92,7 @@ export default function RsvpSection() {
                   name="guests"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Número de Asistentes</FormLabel>
+                      <FormLabel>Número de Entradas</FormLabel>
                       <FormControl>
                         <Input type="number" min="1" max="10" {...field} className="bg-input border-primary/30 focus:border-accent focus:ring-accent" />
                       </FormControl>
@@ -101,11 +101,15 @@ export default function RsvpSection() {
                   )}
                 />
                 <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-accent text-lg py-6" disabled={form.formState.isSubmitting}>
-                  Enviar RSVP
+                  Comprar Entradas
                 </Button>
               </form>
             </Form>
           </CardContent>
+          <CardFooter className='flex-col gap-2 text-center text-sm text-muted-foreground'>
+             <p>Para comprar, contáctanos:</p>
+             <p className='font-bold text-lg text-primary-foreground'>+930 789 609</p>
+          </CardFooter>
         </Card>
       </div>
     </section>
