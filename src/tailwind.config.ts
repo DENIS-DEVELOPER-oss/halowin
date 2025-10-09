@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Roboto', 'sans-serif'],
-        headline: ['Creepster', 'cursive'],
+        body: ['PT Sans', 'sans-serif'],
+        headline: ['Metal Mania', 'cursive'],
         code: ['monospace'],
       },
       colors: {
