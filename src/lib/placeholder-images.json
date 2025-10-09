@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Un bosque encantado y oscuro con niebla.",
-      "imageUrl": "https://picsum.photos/seed/creepyforest/1920/1080",
-      "imageHint": "enchanted forest"
+      "description": "Un cementerio tenebroso en una noche de niebla.",
+      "imageUrl": "https://picsum.photos/seed/graveyard/1920/1080",
+      "imageHint": "cemetery graveyard"
     },
     {
       "id": "gallery-1",
