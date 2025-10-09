@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Un cementerio tenebroso en una noche de niebla.",
-      "imageUrl": "https://picsum.photos/seed/graveyard/1920/1080",
-      "imageHint": "cemetery graveyard"
+      "description": "Noche tenebrosa con murciélagos sobre un castillo embrujado.",
+      "imageUrl": "https://picsum.photos/seed/bats/1920/1080",
+      "imageHint": "haunted castle"
     },
     {
       "id": "gallery-1",
