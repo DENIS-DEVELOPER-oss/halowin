@@ -27,19 +27,24 @@ const drinks = [
 
 const combos = [
   {
-    name: "Combo Vampiro",
-    description: "1 Botella de Ron + Gaseosa + Hielo",
-    price: "S/ 100",
+    name: "Ruskaya Inicial",
+    description: "1 Ruskaya + 1 Gaseosa o Tampico + 2 Chupetines Globo Pop (o cigarrillos). Incluye 2 entradas gratuitas.",
+    price: "S/ 85",
   },
   {
-    name: "Combo Zombie",
-    description: "1 Botella de Vodka + Jugo de Naranja + Hielo",
-    price: "S/ 120",
+    name: "Medellin Inicial",
+    description: "1 Medellin + 1 Gaseosa + 2 Chupetines Globo Pop (o cigarrillos). Incluye 2 entradas gratuitas.",
+    price: "S/ 95",
   },
   {
-    name: "Combo Fantasma",
-    description: "6 Cervezas (Pilsen o Cusqueña)",
-    price: "S/ 50",
+    name: "Red Label Inicial",
+    description: "1 Red Label + 1 Gaseosa o Agua + Hielo + 2 Chupetines Globo Pop (o cigarrillos). Incluye 2 entradas gratuitas.",
+    price: "S/ 130",
+  },
+  {
+    name: "Black Label Inicial",
+    description: "1 Black Label + 1 Gaseosa o Agua + Hielo + 2 Chupetines Globo Pop (o cigarrillos). Incluye 2 entradas gratuitas.",
+    price: "S/ 180",
   },
 ];
 
