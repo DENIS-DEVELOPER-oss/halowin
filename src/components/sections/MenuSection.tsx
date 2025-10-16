@@ -66,11 +66,18 @@ export default function MenuSection() {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <ul className="space-y-3">
+                  <ul className="space-y-4">
                     {category.items.map((item, itemIndex) => (
-                      <li key={itemIndex} className="flex justify-between text-primary-foreground text-lg hover:text-accent transition-colors duration-200">
-                        <span>{item.name}</span>
-                        <span className="font-bold text-primary">{item.price}</span>
+                      <li key={itemIndex} className="p-3 rounded-lg bg-black/30 border border-primary/10 hover:bg-primary/10 transition-colors duration-200">
+                        <div className="flex justify-between items-baseline">
+                          <span className="text-primary-foreground text-lg">{item.name}</span>
+                          <span className="font-bold text-primary text-xl">{item.price}</span>
+                        </div>
+                        <Button asChild size="sm" className="mt-2 bg-primary/60 hover:bg-accent transition-all duration-300 transform hover:scale-105 shadow-md shadow-primary/20 text-xs">
+                          <Link href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hola,%20quisiera%20pedir%20un(a)%20${encodeURIComponent(item.name)}.`} target="_blank">
+                            Pedir
+                          </Link>
+                        </Button>
                       </li>
                     ))}
                   </ul>
