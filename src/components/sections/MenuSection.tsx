@@ -1,5 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { GlassWater, Beer, Sparkles, TestTube2 } from "lucide-react";
+import { Beer, Sparkles, TestTube2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 const drinks = [
   {
@@ -40,6 +42,8 @@ const combos = [
     price: "S/ 50",
   },
 ];
+
+const WHATSAPP_NUMBER = "51930789609";
 
 export default function MenuSection() {
   return (
@@ -92,6 +96,11 @@ export default function MenuSection() {
                         <p className="font-bold text-2xl text-accent">{combo.price}</p>
                       </div>
                       <CardDescription className="text-muted-foreground mt-1">{combo.description}</CardDescription>
+                       <Button asChild size="sm" className="mt-4 bg-primary/80 hover:bg-accent transition-all duration-300 transform hover:scale-105 shadow-lg shadow-primary/30 text-xs">
+                        <Link href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hola,%20quisiera%20pedir%20el%20${encodeURIComponent(combo.name)}.`} target="_blank">
+                          Pedir
+                        </Link>
+                      </Button>
                     </div>
                   ))}
                 </CardContent>
